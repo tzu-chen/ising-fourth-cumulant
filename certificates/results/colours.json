@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "kind": "identity",
+  "local_support_strata": [
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 4,
+      "inputs": 16,
+      "characters": 16,
+      "positive": 2
+    },
+    {
+      "support_size": 16,
+      "inputs": 128,
+      "characters": 65536,
+      "positive": 1024
+    }
+  ],
+  "fixed_total_graphs": [
+    {
+      "vertices": 4,
+      "connected_graphs": 5,
+      "equality": 0
+    },
+    {
+      "vertices": 5,
+      "connected_graphs": 50,
+      "equality": 0
+    },
+    {
+      "vertices": 6,
+      "connected_graphs": 868,
+      "equality": 0
+    }
+  ],
+  "spin_tests": {
+    "cycle": {
+      "quadruples_with_repetitions": 70,
+      "largest_required_K": "157609/1144789"
+    },
+    "inhomogeneous": {
+      "quadruples_with_repetitions": 126,
+      "largest_required_K": "1041575105042949995895629488681/11585891481237724916869394673456"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational",
+  "graphs": [
+    {
+      "finite_fields": 20,
+      "pair_responses": 80,
+      "quartic_responses": 400,
+      "positive_forcing": 320
+    },
+    {
+      "finite_fields": 30,
+      "pair_responses": 150,
+      "quartic_responses": 1050,
+      "positive_forcing": 690
+    }
+  ]
+}

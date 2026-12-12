@@ -1,0 +1,22 @@
+{
+  "path": {
+    "sites": 9,
+    "tanh": "1/4",
+    "states": 512,
+    "fourth_cumulant": "-2025/8388608",
+    "star": "2191725/2147483648",
+    "diagram": "2209760048626294934133225/77371252455336267181195264",
+    "required_K": "2967593212735236603904/9821155771672421929481",
+    "coefficient_1_over_4_rejected": true
+  },
+  "ring": {
+    "sites": 8,
+    "tanh": "1/3",
+    "states": 256,
+    "susceptibility": "6560/3281",
+    "bubble": "13478344/10764961",
+    "integrated_negative_fourth": "236127104/10764961",
+    "D_times_B_over_chi4": "3108010093199/1808487040000"
+  },
+  "status": "passed"
+}

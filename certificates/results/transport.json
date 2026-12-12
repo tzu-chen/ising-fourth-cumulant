@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "arithmetic": "exact integer",
+  "fixed_totals": [
+    {
+      "allocations": 4096,
+      "middle_switches": 16,
+      "raw_visit_identities": 32,
+      "strictly_partial_sectors": 9,
+      "weighted_inequalities": 3
+    },
+    {
+      "allocations": 65536,
+      "middle_switches": 25,
+      "raw_visit_identities": 50,
+      "strictly_partial_sectors": 24,
+      "weighted_inequalities": 3
+    },
+    {
+      "allocations": 65536,
+      "middle_switches": 16,
+      "raw_visit_identities": 32,
+      "strictly_partial_sectors": 14,
+      "weighted_inequalities": 3
+    }
+  ],
+  "spin_sums": [
+    {
+      "spin_configurations": 32,
+      "distinct_mark_inequalities": 360,
+      "repeated_mark_inequalities": 1515,
+      "integrated_inequalities": 1875,
+      "diagonal_energy_comparisons": 124
+    },
+    {
+      "spin_configurations": 64,
+      "distinct_mark_inequalities": 1080,
+      "repeated_mark_inequalities": 2808,
+      "integrated_inequalities": 3888,
+      "diagonal_energy_comparisons": 252
+    }
+  ]
+}

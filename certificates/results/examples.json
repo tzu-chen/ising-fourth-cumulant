@@ -1,0 +1,275 @@
+{
+  "status": "passed",
+  "single_site": {
+    "site_states": 256,
+    "values_of_2phi": [
+      -4,
+      -2,
+      0,
+      2,
+      4
+    ],
+    "O_orthogonal": true,
+    "coefficient_all_equal": "-1/4",
+    "coefficient_each_pairing": [
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "max_degree": 6,
+    "monomials": 74613,
+    "strictly_positive": 2245,
+    "minimum_sum_over_256_states": 0,
+    "pass": true
+  },
+  "fixed_totals": [
+    {
+      "name": "two edges",
+      "edge_copies": 2,
+      "colourings": 16,
+      "L": 1,
+      "R": {
+        "12|34": 1,
+        "13|24": 0,
+        "14|23": 0
+      },
+      "T": 0,
+      "miss": {
+        "12|34": 1,
+        "13|24": 0,
+        "14|23": 0
+      },
+      "S": {},
+      "visits": [
+        {},
+        {},
+        {}
+      ],
+      "joint_visits": [
+        {},
+        {},
+        {}
+      ],
+      "quadratic_tests": 0,
+      "quadratic_largest_required_K": "0",
+      "checks": {
+        "T_independent_of_pairing": true,
+        "2T_equals_sumR_minus_L": true,
+        "L_equals_T_plus_misses": true,
+        "L2_le_sum_R2": true,
+        "pair_sum_le_T2": true,
+        "S_equals_visit_count_every_pairing": true,
+        "quadratic_all_integer_weights": true
+      },
+      "pass": true
+    },
+    {
+      "name": "star",
+      "edge_copies": 4,
+      "colourings": 256,
+      "L": 1,
+      "R": {
+        "12|34": 1,
+        "13|24": 1,
+        "14|23": 1
+      },
+      "T": 1,
+      "miss": {
+        "12|34": 0,
+        "13|24": 0,
+        "14|23": 0
+      },
+      "S": {
+        "o": 1
+      },
+      "visits": [
+        {
+          "o": 1
+        },
+        {
+          "o": 1
+        },
+        {
+          "o": 1
+        }
+      ],
+      "joint_visits": [
+        {
+          "o,o": 1
+        },
+        {
+          "o,o": 1
+        },
+        {
+          "o,o": 1
+        }
+      ],
+      "quadratic_tests": 5,
+      "quadratic_largest_required_K": "1/3",
+      "checks": {
+        "T_independent_of_pairing": true,
+        "2T_equals_sumR_minus_L": true,
+        "L_equals_T_plus_misses": true,
+        "L2_le_sum_R2": true,
+        "pair_sum_le_T2": true,
+        "S_equals_visit_count_every_pairing": true,
+        "quadratic_all_integer_weights": true
+      },
+      "pass": true
+    },
+    {
+      "name": "ladder",
+      "edge_copies": 6,
+      "colourings": 4096,
+      "L": 4,
+      "R": {
+        "12|34": 4,
+        "13|24": 2,
+        "14|23": 2
+      },
+      "T": 2,
+      "miss": {
+        "12|34": 2,
+        "13|24": 0,
+        "14|23": 0
+      },
+      "S": {
+        "u": 2,
+        "v": 2
+      },
+      "visits": [
+        {
+          "u": 2,
+          "v": 2
+        },
+        {
+          "u": 2,
+          "v": 2
+        },
+        {
+          "u": 2,
+          "v": 2
+        }
+      ],
+      "joint_visits": [
+        {
+          "u,u": 2,
+          "u,v": 0,
+          "v,u": 0,
+          "v,v": 2
+        },
+        {
+          "u,u": 2,
+          "u,v": 2,
+          "v,u": 2,
+          "v,v": 2
+        },
+        {
+          "u,u": 2,
+          "u,v": 2,
+          "v,u": 2,
+          "v,v": 2
+        }
+      ],
+      "quadratic_tests": 25,
+      "quadratic_largest_required_K": "2/5",
+      "checks": {
+        "T_independent_of_pairing": true,
+        "2T_equals_sumR_minus_L": true,
+        "L_equals_T_plus_misses": true,
+        "L2_le_sum_R2": true,
+        "pair_sum_le_T2": true,
+        "S_equals_visit_count_every_pairing": true,
+        "quadratic_all_integer_weights": true
+      },
+      "pass": true
+    },
+    {
+      "name": "K4",
+      "edge_copies": 6,
+      "colourings": 4096,
+      "L": 22,
+      "R": {
+        "12|34": 18,
+        "13|24": 18,
+        "14|23": 18
+      },
+      "T": 16,
+      "miss": {
+        "12|34": 2,
+        "13|24": 2,
+        "14|23": 2
+      },
+      "S": {},
+      "visits": [
+        {},
+        {},
+        {}
+      ],
+      "joint_visits": [
+        {},
+        {},
+        {}
+      ],
+      "quadratic_tests": 0,
+      "quadratic_largest_required_K": "0",
+      "checks": {
+        "T_independent_of_pairing": true,
+        "2T_equals_sumR_minus_L": true,
+        "L_equals_T_plus_misses": true,
+        "L2_le_sum_R2": true,
+        "pair_sum_le_T2": true,
+        "S_equals_visit_count_every_pairing": true,
+        "quadratic_all_integer_weights": true
+      },
+      "pass": true
+    }
+  ],
+  "endpoint_path": [
+    {
+      "edges": 2,
+      "tanh": "1/20",
+      "required_K": "6400000000/34190328889"
+    },
+    {
+      "edges": 2,
+      "tanh": "1/5",
+      "required_K": "390625/2140556"
+    },
+    {
+      "edges": 2,
+      "tanh": "1/2",
+      "required_K": "64/409"
+    },
+    {
+      "edges": 5,
+      "tanh": "1/20",
+      "required_K": "104857600000000000000000000/385061940252221448533368889"
+    },
+    {
+      "edges": 5,
+      "tanh": "1/5",
+      "required_K": "95367431640625/358522194140764"
+    },
+    {
+      "edges": 5,
+      "tanh": "1/2",
+      "required_K": "1048576/4608089"
+    },
+    {
+      "edges": 8,
+      "tanh": "1/20",
+      "required_K": "322122547200000000000000000000000000000000/1003435203757299681858512972458669511122963"
+    },
+    {
+      "edges": 8,
+      "tanh": "1/5",
+      "required_K": "69849193096160888671875/221927984284781141666852"
+    },
+    {
+      "edges": 8,
+      "tanh": "1/2",
+      "required_K": "3221225472/11731801459"
+    }
+  ]
+}

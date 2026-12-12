@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "seed": 20261128,
+  "sample": {
+    "connectivity": 400,
+    "counts_only": 120,
+    "repeated_edges": 429,
+    "equality_cases": 39,
+    "max_minR_over_positive_T": "9/8"
+  },
+  "extra_ladder": {
+    "L": 256,
+    "R": [
+      248,
+      112,
+      104
+    ],
+    "T": 104,
+    "slack": 19328
+  }
+}

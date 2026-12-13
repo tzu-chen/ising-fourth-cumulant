@@ -2,15 +2,14 @@
 
 Companion to *A one-bubble inequality and non-Gaussian limits of the critical three-dimensional Ising model*.
 
-This preliminary release contains [seven exact finite checks](certificates/README.md) and
-[a partial Lean 4 formalization](lean/README.md). The paper gives an analytic and
-combinatorial proof. The checks are independent tests on finite examples.
-The Lean proofs cover several general statements, including the four-colour
-inequality for **every finite labelled total** in Proposition 3.1.
+This repository contains [seven exact finite checks](certificates/README.md)
+and a [partial Lean 4 formalization](lean/README.md). **Theorem 1.2 remains
+open in Lean.** Given the two-point inputs, the [reduction](lean/HigherVoa/Ising/Reduction.lean)
+leaves the pointwise fourth-cumulant bound (3) on the radii satisfying (20).
 
-## Reproduce the release
+## Verify this checkout
 
-From the root of a checkout of `v0.1.0` run
+From the repository root, run
 
 ```sh
 sha256sum --check SHA256SUMS
@@ -35,16 +34,15 @@ and how to inspect the declarations.
 
 | Manuscript | Exact checks | Lean |
 | --- | --- | --- |
-| §2 · Random currents | Switching and component examples in the suites below | Parity expansion, switching, visits and meetings through (8), correlation inequalities and the free limit |
-| §3 · Four colours | [Single-site signs](certificates/checks/colours.py), [examples](certificates/checks/examples.py), [multigraphs](certificates/checks/multigraphs.py), [transport](certificates/checks/transport.py) | [Proposition 3.1](lean/HigherVoa/Ising/FourColours.lean) and [the fixed-total step of Proposition 3.2](lean/HigherVoa/Ising/Transport.lean) |
-| §4 · One-bubble inequality | [Spin sums and constants](certificates/checks/spin_sums.py) | Theorem 1.1 remains outside this release |
-| §5 · Critical two-point function | — | [Linear lower bound](lean/HigherVoa/Ising/Susceptibility.lean) and [unboundedness of the selected radii](lean/HigherVoa/Ising/Radii.lean) |
-| §§7–10 · Prediction across a cut | [Bond responses](certificates/checks/response.py), [residuals and clocks](certificates/checks/residual.py) | — |
+| §2 · Random currents | Switching and component examples in the suites below | Parity expansion, switching, [visits and meetings through (10)](lean/HigherVoa/Ising/Exposure.lean), correlation inequalities and the free limit |
+| §3 · Four colours | [Single-site signs](certificates/checks/colours.py), [examples](certificates/checks/examples.py), [multigraphs](certificates/checks/multigraphs.py), [transport](certificates/checks/transport.py) | [Proposition 3.1](lean/HigherVoa/Ising/FourColours.lean) and [Proposition 3.2 for spin sums](lean/HigherVoa/Ising/SpinSums.lean) |
+| §4 · One-bubble inequality | [Spin sums and constants](certificates/checks/spin_sums.py) | Theorem 1.1 is outside the formalization |
+| §§5–6 · Two-point function | — | [Record radii](lean/HigherVoa/Ising/Axial.lean), [block bound](lean/HigherVoa/Ising/Block.lean) and [subsequential pair measure](lean/HigherVoa/Ising/PairExistence.lean) under the stated inputs |
+| §§7–10 · Prediction across a cut | [Bond responses](certificates/checks/response.py), [residuals and clocks](certificates/checks/residual.py) | [Exact comparison](lean/HigherVoa/Ising/ExactComparison.lean), [finite estimates and conditional limits](lean/HigherVoa/Ising/Variance.lean) |
 
-[Theorem 1.2 is stated in Lean](lean/HigherVoa/Ising/Statement.lean). Its pointwise
-and integrated fourth-cumulant lower bounds remain open in this formalization.
-The argument for non-Gaussian field limits in Corollary 1.3 is outside the
-formalization. No computation here decides an infinite-volume limit.
+The [Lean guide](lean/README.md#scope) lists the assumptions and open steps.
+Lean verifies the [implication from (3) to (4)](lean/HigherVoa/Ising/Integrated.lean).
+The field limit in Corollary 1.3 is outside the formalization.
 
 ## Provenance and license
 

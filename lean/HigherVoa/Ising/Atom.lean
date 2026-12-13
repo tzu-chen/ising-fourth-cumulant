@@ -24,7 +24,7 @@ masses of small cubes are small,
 This file derives both from the two properties `PairLimit` (the part of
 Lemma 5.1 stated in `PairMeasure.lean`) and `ProjectLimit` (Lemma 6.2,
 stated in `Prediction.lean`). Theorem `exists_pairLimit` in `PairExistence.lean`
-gives a suitable subsequence. `ProjectLimit` remains a hypothesis.
+gives a suitable subsequence. `Smoothing.lean` supplies `ProjectLimit`.
 
 The argument is the one of the manuscript. Take a bump `f` inside the cube
 `[-1, 1]³` and a bump `g` outside it, and `u = f + g`.

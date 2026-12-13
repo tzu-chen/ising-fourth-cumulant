@@ -15,8 +15,8 @@ Section 6.2 of the manuscript fixes a closed axis-parallel cube with boundary
 and that the excess of the penalized minimum over the exact one tends to
 zero in the order `lim_{t → ∞} limsup_R`.
 
-This file states the lemma and does not prove it. The Hilbert space of the
-covariance norm is not constructed. Since `‖Π_h f‖² = ‖f‖² − inf_p ‖f − p‖²`
+`PredictionLimit.lean` derives the lemma from the smoothing bound of
+Lemma 6.1. Since `‖Π_h f‖² = ‖f‖² − inf_p ‖f − p‖²`
 over the predictors `p ∈ C_c^∞(U_h)`, the lemma is stated for the residual
 
 `contResid α k a b h f = inf_p (f − p, f − p)_μ`,

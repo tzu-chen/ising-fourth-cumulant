@@ -7,10 +7,9 @@ public import HigherVoa.Ising.Axial
 
 This file derives (18) from the estimates on rows in a fixed box in Section 5.
 
-The scale radii (20) are the case of Theorem 1.2 that is still open in this
-library. Its argument starts from four sites with a small normalized fourth
-cumulant and passes to a whole block of spins: with `Y` the indicator of a
-cube of radius of order `R`,
+For the scale radii (20), the proof of Theorem 1.2 passes from four sites
+with a small normalized fourth cumulant to a whole block of spins. With
+`Y` the indicator of a cube of radius of order `R`,
 
   `J_c(Y, Y, Y, Y) ≤ C (N X)² d_R(K)^{1/4}`,                      (18)
 

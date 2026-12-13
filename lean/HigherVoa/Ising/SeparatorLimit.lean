@@ -17,10 +17,10 @@ This file derives (separator) for one pair of nonnegative tests from the
 two properties `PairLimit` (Lemma 5.1, as far as stated in
 `PairMeasure.lean`) and `ProjectLimit` (Lemma 6.2, stated in
 `Prediction.lean`). Theorem `exists_pairLimit` in `PairExistence.lean` gives a
-suitable subsequence. `ProjectLimit` remains a hypothesis. The lattice
+suitable subsequence. `Smoothing.lean` supplies `ProjectLimit`. The lattice
 estimate is `eventually_cross_sq_le` of `Separator.lean`.
 
-The Hilbert space of the covariance norm is not constructed. With
+With
 `contResid h f = ‖(I − Π_h) f‖²_μ`, the left side of (separator) is, by
 polarization, half of
 
@@ -40,8 +40,8 @@ then bounds the mixed term `B = P_∞(f + g) − P_∞(f) − P_∞(g)` by `4 ε
 The hypothesis (tight) of the lattice inequality is Corollary 7.2
 (`PairLimit.tightAlong`).
 
-What remains of Corollary 10.2 is the passage from one pair to all tests at
-once: signed tests and a countable dense family. It is not in this file.
+`PairLimit.exists_width` in `Locality.lean` chooses a common width for the
+countable family of pairs used in Section 11.
 
 ## Main statements
 

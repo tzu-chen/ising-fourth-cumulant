@@ -13,7 +13,7 @@ public import Mathlib.Topology.Instances.ENNReal.Lemmas
 
 This file defines `Ising.FourthCumulantStatement` for Theorem 1.2. The
 proofs here concern basic properties of the quantities in the statement.
-The two fourth-cumulant estimates remain open in this formalization.
+`Conclusion.lean` derives both estimates from the three two-point inputs.
 
 The model is the nearest-neighbour ferromagnet on `ℤ³` at zero field in the
 free state. The coupling `β` is critical when the susceptibility is finite

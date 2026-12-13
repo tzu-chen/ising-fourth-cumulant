@@ -6,13 +6,12 @@ public import HigherVoa.Ising.Integrated
 /-!
 # Theorem 1.2 reduced to the scale radii
 
-This file collects what the library proves about Theorem 1.2 of the manuscript
-into one implication. The set of radii is unbounded (`Ising.radii_unbounded`),
-the pointwise bound (3) holds on the radii that satisfy (19)
+The set of radii is unbounded (`Ising.radii_unbounded`), the pointwise
+bound (3) holds on the radii that satisfy (19)
 (`Ising.pointwiseOn_record_of_inputs`), and (3) implies the bound (4)
-(`Ising.integratedBound_of_pointwiseBound`). What is left is the pointwise
-bound (3) on the radii that satisfy (20), Sections 5–11 of the manuscript. It
-is a hypothesis here.
+(`Ising.integratedBound_of_pointwiseBound`). This reduction takes (3) on
+the radii satisfying (20) as a hypothesis. `Conclusion.lean` supplies it
+via `Ising.pointwiseOn_scale_of_inputs`.
 
 Two of the published inputs appear as hypotheses: the spatial comparison at
 the critical coupling and the transfer moments below it.

@@ -18,10 +18,9 @@ The first command fetches prebuilt dependencies and needs several GB of
 disk space. The last command displays the axiom lists, including on a
 cached build. The [root module](HigherVoa.lean) imports
 [Axioms.lean](HigherVoa/Ising/Axioms.lean), which prints the axiom
-dependencies of 470 declarations. Each list is a subset of
-`[propext, Classical.choice, Quot.sound]`. Hypotheses such as
-`ProjectLimit` appear in theorem statements and do not appear in the
-axiom lists.
+dependencies of 790 declarations. Each list is a subset of
+`[propext, Classical.choice, Quot.sound]`. The three two-point hypotheses
+appear in the [type of the final theorem](HigherVoa/Ising/Conclusion.lean#L829).
 
 ## Reading order
 
@@ -42,8 +41,11 @@ sites cancel in source sets by symmetric difference.
 | §5 · The two cases | [Axial](HigherVoa/Ising/Axial.lean), [Block](HigherVoa/Ising/Block.lean) | `pointwiseOn_record_of_inputs`, `block_scale_of_inputs` |
 | Lemma 5.1 · Vague limit and bounds | [PairExistence](HigherVoa/Ising/PairExistence.lean), [PairBounds](HigherVoa/Ising/PairBounds.lean) | `exists_pairLimit`, `PairLimit.ae_le_div_norm`, `PairLimit.cone_small`, `PairLimit.cone_large` |
 | §§6–7 · Covariance and exact prediction | [PairMeasure](HigherVoa/Ising/PairMeasure.lean), [ExactComparison](HigherVoa/Ising/ExactComparison.lean), [CubeCut](HigherVoa/Ising/CubeCut.lean) | `PairLimit.tendsto_cross`, `exactForm_anti`, `two_mul_G_le_of_cube` |
+| Lemmas 6.1–6.2 · Spectral density, smoothing and prediction | [SpecLimit](HigherVoa/Ising/SpecLimit.lean), [Smoothing](HigherVoa/Ising/Smoothing.lean), [PredictionLimit](HigherVoa/Ising/PredictionLimit.lean) | `exists_spectralDensity`, `smoothBound_of_inputs`, `projectLimit_of_inputs` |
 | §§8–9 · Bond response and erasure | [BondResponse](HigherVoa/Ising/BondResponse.lean), [LossBulk](HigherVoa/Ising/LossBulk.lean), [Clock](HigherVoa/Ising/Clock.lean), [Tail](HigherVoa/Ising/Tail.lean) | `cutInt_loss_le_of_intact`, `abs_clockRow_sub_penRow_depleted_le`, `sum_tailRem_le` |
 | §10 · Variance comparison | [Variance](HigherVoa/Ising/Variance.lean), [Separator](HigherVoa/Ising/Separator.lean) | `abs_penForm_sub_le_of_scale`, `eventually_abs_penForm_sub_le`, `eventually_cross_sq_le` |
+| §11 · Local inverse | [Locality](HigherVoa/Ising/Locality.lean), [InversePolynomial](HigherVoa/Ising/InversePolynomial.lean) | `SpectralDensity.integral_mul_inv_eq_zero`, `SpectralDensity.exists_inv_eq_polyP` |
+| Theorem 1.2 | [Conclusion](HigherVoa/Ising/Conclusion.lean), [Integrated](HigherVoa/Ising/Integrated.lean) | `pointwiseOn_scale_of_inputs`, `fourthCumulantStatement_of_inputs` |
 
 For two currents the sums over edge multiplicities are performed first,
 retaining the occupied edges and both sets of odd edges. For four colours
@@ -59,22 +61,19 @@ for the product indexed by any finite multiset, including repeated variables.
 it and infinite susceptibility at it. Existence of such a coupling is
 outside this development.
 
-[Inputs.lean](HigherVoa/Ising/Inputs.lean) states three published hypotheses.
-The [reduction of Theorem 1.2](HigherVoa/Ising/Reduction.lean) uses
-`SpatialComparison` and subcritical `TransferMoments` to handle (19).
-The pointwise estimate on (20) remains open. The block and pair measure
-arguments also use `SlidingBound`. If the estimate fails, the theorem
-`exists_pairLimit_of_not_pointwiseOn` gives a sequence with small block
-sums and a limiting pair measure on continuous compactly supported tests.
+[`fourthCumulantStatement_of_inputs`](HigherVoa/Ising/Conclusion.lean#L829)
+takes three estimates from Section 5 of Aizenman and Duminil-Copin as
+[explicit hypotheses](HigherVoa/Ising/Inputs.lean). For every critical
+coupling `β` they are
 
-Theorem 10.1 in its asymptotic form assumes `BlockSmallAlong` and
-`TightAlong`. Given the pair limit, [Atom](HigherVoa/Ising/Atom.lean)
-derives tightness from [`ProjectLimit`](HigherVoa/Ising/Prediction.lean),
-the unproved prediction limit of Lemma 6.2. Under these hypotheses,
-[SeparatorLimit](HigherVoa/Ising/SeparatorLimit.lean) derives Corollary 10.2
-for each fixed pair of nonnegative tests. The spectral and prediction
-estimates, the passage to all tests and the local inverse argument in §11
-remain open. [Integrated](HigherVoa/Ising/Integrated.lean) proves (4) from (3).
+- `SpatialComparison β` (Proposition 5.1),
+- `TransferMoments β'` for every `0 ≤ β' < β` (Proposition 5.3),
+- `SlidingBound β` (Theorem 5.6).
+
+Lean derives an unbounded set of dyadic radii and both fourth-cumulant
+bounds on that same set. The proof of (3) combines the [record case
+(19)](HigherVoa/Ising/Axial.lean) and the [scale case (20)](HigherVoa/Ising/Conclusion.lean).
+[Integrated](HigherVoa/Ising/Integrated.lean) derives (4) from (3).
 
 [FieldBound](HigherVoa/Ising/FieldBound.lean) proves `FieldCovarianceBound`
 for real fields by identifying the two Gibbs measures. The [four files](HigherVoa/External/OAI/Ising)
